@@ -1,0 +1,30 @@
+.operator-dashboard { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
+
+.commands-panel { flex: 1; min-width: 280px; }
+.commands-panel h2 { font-size: 18px; font-weight: 700; color: #374151; margin: 0 0 18px; }
+
+.command-cards { display: flex; flex-direction: column; gap: 14px; }
+
+.command-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.command-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(124,58,237,0.15); }
+
+.cmd-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.cmd-info { flex: 1; }
+.cmd-name { font-size: 16px; font-weight: 700; color: #1e293b; }
+.cmd-gesture { font-size: 12px; color: #64748b; margin-top: 3px; }
+.cmd-gesture strong { color: #374151; }
+.cmd-symbol { font-size: 26px; }

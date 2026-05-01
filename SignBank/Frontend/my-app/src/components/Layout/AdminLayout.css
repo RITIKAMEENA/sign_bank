@@ -1,0 +1,82 @@
+.admin-layout {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #f0fdf4 0%, #faf5ff 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-header {
+  background: #fff;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: relative;
+  box-shadow: 0 2px 12px rgba(124,58,237,0.08);
+}
+
+.admin-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #059669, #7c3aed);
+}
+
+.admin-brand { display: flex; align-items: center; gap: 12px; }
+
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #059669, #7c3aed);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.brand-title { font-size: 15px; font-weight: 800; color: #1e293b; }
+.brand-sub { font-size: 11px; color: #7c3aed; font-weight: 500; }
+
+.back-btn {
+  background: rgba(124,58,237,0.06);
+  border: 1px solid rgba(124,58,237,0.2);
+  padding: 7px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #7c3aed;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.back-btn:hover { background: rgba(124,58,237,0.12); }
+
+.logout-btn {
+  background: none;
+  border: 1px solid rgba(239,68,68,0.2);
+  font-size: 13px;
+  color: #ef4444;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 8px;
+  transition: all 0.15s;
+}
+.logout-btn:hover { background: rgba(239,68,68,0.08); }
+
+.admin-main {
+  flex: 1;
+  padding: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
